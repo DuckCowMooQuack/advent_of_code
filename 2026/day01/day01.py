@@ -5,9 +5,6 @@ with open ("list", "r", encoding="utf-8") as file:
 
 counts = dict(Counter(content))
 
-max_key = None
-max_val = float("-inf")
-
 sorted_counts = dict(
     sorted(counts.items(), key=lambda item: item[1], reverse=True)
 )
